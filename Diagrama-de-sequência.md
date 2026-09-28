@@ -7,3 +7,8 @@ Devido às mudanças e ao amadurecimento dos requisitos ao longo do desenvolvime
 Uma nova versão do diagrama está sendo elaborada de acordo com as funcionalidades e requisitos definidos durante o andamento do projeto. Em breve, será adicionada ao repositório uma **versão atualizada e revisada**, desenvolvida utilizando a ferramenta [draw.io](https://app.diagrams.net/).
 
 > **Observação:** A versão atual deve ser considerada apenas como um registro do planejamento inicial do projeto e não representa necessariamente o fluxo definitivo do sistema.
+
+### Quadro de Atividades
+
+<img width="1312" height="1199" alt="Modelo de teste de possiveis atividades do projeto conecta diarista" src="https://github.com/user-attachments/assets/d6eb8d32-102c-4733-aab4-2948d2203615" />
+
